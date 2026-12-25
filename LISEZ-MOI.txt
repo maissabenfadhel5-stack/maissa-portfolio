@@ -1,0 +1,13 @@
+MINIWEB STUDIO — PORTFOLIO
+
+1) Ouvrez le dossier.
+2) Ouvrez index.html dans votre navigateur pour voir le site.
+3) Pour modifier le site, ouvrez le dossier dans VS Code.
+4) Modifiez l'adresse TON-EMAIL@EXEMPLE.COM dans index.html avant publication.
+5) Les trois projets sont des concepts fictifs : gardez la mention « Projet fictif / Démo »
+   jusqu'à ce que vous les ayez réellement réalisés et vérifiés.
+6) Personnalisez le texte, les compétences et les coordonnées avant de partager le portfolio.
+
+Fichiers :
+- index.html : contenu du site
+- style.css : design et adaptation mobile

@@ -1,0 +1,11 @@
+Portfolio personnel
+Un exemple de portfolio professionnel.
+
+Pour ouvrir le site :
+1. Décompressez le dossier.
+2. Ouvrez index.html dans Chrome, Edge ou Firefox.
+3. Modifiez les textes, coordonnées et liens de contact avant toute utilisation réelle.
+
+Le menu mobile fonctionne. Les liens de navigation mènent aux sections de la page.
+Les images de fond du site Café / Institut nécessitent une connexion Internet.
+Tous les noms, tarifs, coordonnées et contenus sont fictifs et servent uniquement à la démonstration.
