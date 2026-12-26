@@ -24,7 +24,7 @@ h1{font-size:clamp(2.5rem,5.4vw,4.6rem);font-weight:750}h1 em{font-style:normal;
 .btn:hover{transform:translateY(-2px);background:var(--accent);border-color:var(--accent)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{color:#fff;background:var(--ink)}
 .stack-shots{position:relative;aspect-ratio:1/.92}
-.stack-shots img{position:absolute;width:82%;border-radius:14px;border:6px solid #fff;box-shadow:0 30px 60px -25px #14151a66}
+.stack-shots img{position:absolute;width:82%;border-radius:14px;border:6px solid #fff;box-shadow:0 30px 60px -25px #14151a66 ;transition: scale .3s ease;}
 .stack-shots img:nth-child(1){top:0;right:0;transform:rotate(5deg)}.stack-shots img:nth-child(2){top:22%;left:0;transform:rotate(-5deg)}.stack-shots img:nth-child(3){bottom:0;right:6%;transform:rotate(1.5deg)}
 .section{padding-block:88px}
 .heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:44px}.heading p{color:var(--mute);max-width:36ch}
@@ -60,11 +60,6 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 }
 @media (max-width:420px){nav div{gap:11px;font-size:.84rem}.logo{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-/* تكبير التصاور وقت نعدّي عليها الـ souris */
-.stack-shots img {
-  transition: scale .3s ease;
-}
-
 .stack-shots img:hover {
   scale: 1.08;
   z-index: 2;
