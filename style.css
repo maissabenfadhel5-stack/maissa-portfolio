@@ -60,3 +60,12 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 }
 @media (max-width:420px){nav div{gap:11px;font-size:.84rem}.logo{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* تكبير التصاور وقت نعدّي عليها الـ souris */
+.stack-shots img {
+  transition: scale .3s ease;
+}
+
+.stack-shots img:hover {
+  scale: 1.08;
+  z-index: 2;
+}
