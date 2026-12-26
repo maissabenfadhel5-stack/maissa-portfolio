@@ -1,52 +1,36 @@
 <!doctype html>
 <html lang="fr">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
-        <meta name="description" content="Maison de Beauté — soins et beauté.">
-        <title>Maison de Beauté</title><link rel="stylesheet" href="style.css">
-        <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maison de Beauté : soins du visage, ongles et coiffure (projet de démonstration).">
+  <title>Maison de Beauté | Soins et bien-être</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <header class="site-header">
-        <a class="logo" href="#accueil">maison<span> de beauté</span></a>
-        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-        <nav class="nav"><a href="#accueil">Accueil</a>
-            <a href="#services">Services</a>
-            <a href="#salon">L'institut</a>
-            <a href="#contact">Contact</a></nav>
-        </header>
-<main>
-    <section class="hero" id="accueil">
-        <div class="hero-content">
-            <p class="eyebrow">BEAUTÉ • SOIN • BIEN-ÊTRE</p>
-            <h1>Le temps de<br><em>prendre soin de vous.</em></h1>
-            <p>Un espace apaisant, des gestes attentionnés et des soins adaptés à vos envies.</p>
-            <a class="button" href="#services">Voir nos services</a>
-        </div>
-    </section>
-<section class="section" id="services">
-    <p class="eyebrow">NOS PRESTATIONS</p>
-    <h2>Votre moment beauté</h2>
-    <div class="cards"><article class="card">
-        <div class="visual v1">✧</div>
-        <h3>Soin du visage</h3>
-        <p>Un moment de douceur pour prendre soin de votre peau.</p>
-        <strong>À partir de 35 DT</strong>
-    </article><article class="card">
-        <div class="visual v2">❀</div>
-        <h3>Manucure</h3>
-        <p>Une mise en beauté soignée jusque dans les détails.</p>
-        <strong>À partir de 20 DT</strong>
-    </article>
-    <article class="card">
-        <div class="visual v3">♡</div>
-        <h3>Coiffure</h3>
-        <p>Une coiffure adaptée à votre style et à l'occasion.</p>
-        <strong>À partir de 30 DT</strong>
-    </article>
-</div>
-<p class="note">Tarifs fictifs utilisés uniquement pour cette démonstration.</p>
-</section>
-<section class="about" id="salon"><div><p class="eyebrow">L'INSTITUT</p><h2>La beauté dans les détails.</h2></div><p>Maison de Beauté est un concept d'institut imaginé autour de l'accueil, de la simplicité et du bien-être. Notre objectif : vous offrir une parenthèse agréable.</p></section>
-<section class="section contact" id="contact"><p class="eyebrow">PRENDRE CONTACT</p><h2>Votre prochaine pause commence ici.</h2><p>Adresse : Tunis · Téléphone : +216 00 000 000</p><a class="button" href="mailto:contact@example.com?subject=Demande%20de%20renseignement">Demander des informations</a></section></main><footer>© 2026 Maison de Beauté — Projet fictif de démonstration.</footer><script src="script.js"></script></body></html>
+<header><div class="wrap bar">
+  <a class="logo" href="#accueil">maison <i>de beauté</i></a>
+  <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav aria-label="Navigation principale"><a href="#services">Prestations</a><a href="#institut">L’institut</a><a href="#reserver">Réserver</a></nav>
+</div></header>
+<main class="wrap" id="accueil">
+
+<div class="hero"><div><p class="eyebrow">Beauté · Soin · Bien-être</p><h1>Le temps de<br><em>prendre soin de vous.</em></h1>
+  <p class="lead">Un espace apaisant, des gestes attentionnés et des soins adaptés à vos envies.</p>
+  <div class="actions"><a class="btn" href="#services">Composer mon moment</a></div></div><div class="arch"><svg viewBox="0 0 360 440" aria-hidden="true"><path d="M20 440V180a160 160 0 0 1 320 0v260Z" fill="#d9a7a0"/><circle cx="180" cy="160" r="66" fill="#f6dfc8"/>
+<path d="M60 440q10-150 120-150t120 150Z" fill="#7a3b52"/><g fill="#f8ece4"><path d="M180 190q-55 30 0 120q55-90 0-120Z" opacity=".9"/><path d="M168 300q-90-10-100-90q85 5 100 90Z" opacity=".65"/><path d="M192 300q90-10 100-90q-85 5-100 90Z" opacity=".65"/></g></svg></div></div>
+<form id="booking">
+<section id="services"><p class="eyebrow">Nos prestations</p><h2>Composez votre moment</h2>
+  <div class="chips"><button type="button" data-filter="tout" aria-pressed="true">Tout</button><button type="button" data-filter="visage" aria-pressed="false">Visage</button><button type="button" data-filter="ongles" aria-pressed="false">Ongles</button><button type="button" data-filter="cheveux" aria-pressed="false">Cheveux</button></div>
+  <div class="services"><label class="service" data-cat="visage"><input type="checkbox" name="service" value="Soin éclat du visage" data-price="45" data-min="60"><span><b>Soin éclat du visage</b><small>60 min</small></span><strong>45 DT</strong></label><label class="service" data-cat="visage"><input type="checkbox" name="service" value="Nettoyage de peau" data-price="35" data-min="45"><span><b>Nettoyage de peau</b><small>45 min</small></span><strong>35 DT</strong></label><label class="service" data-cat="ongles"><input type="checkbox" name="service" value="Manucure" data-price="20" data-min="40"><span><b>Manucure</b><small>40 min</small></span><strong>20 DT</strong></label><label class="service" data-cat="ongles"><input type="checkbox" name="service" value="Pose de vernis semi-permanent" data-price="30" data-min="45"><span><b>Pose de vernis semi-permanent</b><small>45 min</small></span><strong>30 DT</strong></label><label class="service" data-cat="cheveux"><input type="checkbox" name="service" value="Brushing" data-price="30" data-min="30"><span><b>Brushing</b><small>30 min</small></span><strong>30 DT</strong></label><label class="service" data-cat="cheveux"><input type="checkbox" name="service" value="Coupe et coiffage" data-price="45" data-min="60"><span><b>Coupe et coiffage</b><small>60 min</small></span><strong>45 DT</strong></label></div><p class="note">Tarifs fictifs, pour la démonstration.</p></section>
+<section id="institut"><div class="values"><article><h3>Écoute</h3><p>Chaque soin commence par vos envies.</p></article><article><h3>Douceur</h3><p>Une ambiance calme, sans précipitation.</p></article><article><h3>Précision</h3><p>La beauté se joue dans les détails.</p></article></div></section>
+<section id="reserver"><div class="book"><div><p class="eyebrow">Réservation</p><h2>Votre prochaine pause.</h2><p id="summary">Aucune prestation choisie.</p></div>
+  <div class="fields"><label>Votre prénom<input name="prenom" required></label><label>Date<input type="date" name="date" required></label><label>Heure<select name="heure"><option>09:00</option><option>10:30</option><option>14:00</option><option>15:30</option><option>17:00</option></select></label>
+  <button class="btn">Demander ce rendez-vous</button><p id="result" role="status"></p></div></div></section>
+</form>
+</main>
+<footer><div class="wrap"><span>© 2026 Maison de Beauté · Projet fictif de démonstration</span><a href="../index.html#projets">← Retour au portfolio</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

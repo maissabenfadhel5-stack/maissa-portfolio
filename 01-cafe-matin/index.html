@@ -3,38 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Café Matin — café, petits-déjeuners et douceurs.">
-  <title>Café Matin | Accueil</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Café Matin : café, petits-déjeuners et douceurs (projet de démonstration).">
+  <title>Café Matin | Café et petits-déjeuners</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-  <a class="logo" href="#accueil">Café Matin<span>.</span></a>
+<header><div class="wrap bar">
+  <a class="logo" href="#accueil">Café Matin<i>.</i></a>
   <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-  <nav class="nav">
-    <a href="#accueil">Accueil</a><a href="#carte">Notre carte</a><a href="#apropos">À propos</a><a href="#contact">Contact</a>
-  </nav>
-</header>
-<main>
-  <section class="hero" id="accueil">
-    <div class="hero-content"><p class="eyebrow">CAFÉ • PETIT-DÉJEUNER • DOUCEURS</p>
-      <h1>Un bon matin<br><em>commence ici.</em></h1>
-      <p>Du café fraîchement préparé, des petits-déjeuners gourmands et une ambiance où l'on aime prendre son temps.</p>
-      <a class="button" href="#carte">Découvrir la carte</a>
-    </div>
-  </section>
-  <section class="section" id="carte">
-    <p class="eyebrow">À DÉGUSTER</p><h2>Les favoris du café</h2>
-    <div class="cards">
-      <article class="card"><div class="food food-one">☕</div><h3>Café signature</h3><p>Un café riche en arômes, préparé à la demande.</p><strong>À partir de 4 DT</strong></article>
-      <article class="card"><div class="food food-two">🥐</div><h3>Petit-déjeuner</h3><p>Une pause douce avec viennoiseries et boisson chaude.</p><strong>À partir de 9 DT</strong></article>
-      <article class="card"><div class="food food-three">🍰</div><h3>Douceur maison</h3><p>Une petite gourmandise pour accompagner votre café.</p><strong>À partir de 5 DT</strong></article>
-    </div>
-  </section>
-  <section class="about" id="apropos"><div><p class="eyebrow">NOTRE ESPRIT</p><h2>Une pause qui fait du bien.</h2></div><p>Café Matin est un concept de café convivial, imaginé pour les rencontres, les discussions et les petits moments rien qu'à soi.</p></section>
-  <section class="section contact" id="contact"><p class="eyebrow">RENDEZ-NOUS VISITE</p><h2>On vous garde une place.</h2><p>Adresse : Centre-ville, Tunis · Téléphone : +216 00 000 000</p><a class="button" href="mailto:contact@example.com?subject=Bonjour%20Caf%C3%A9%20Matin">Nous contacter</a></section>
+  <nav aria-label="Navigation principale"><a href="#carte">La carte</a><a href="#esprit">Notre esprit</a><a href="#visite">Nous trouver</a></nav>
+</div></header>
+<main class="wrap" id="accueil">
+
+<div class="hero">
+  <div><p class="eyebrow">Café · Petit-déjeuner · Douceurs</p><h1>Un bon matin<br><em>commence ici.</em></h1>
+    <p class="lead">Du café préparé à la demande, des petits-déjeuners généreux et le droit de prendre son temps.</p>
+    <div class="actions"><a class="btn" href="#carte">Voir la carte</a><a class="btn line" href="#visite">Nous trouver</a></div>
+    <p class="open" id="open" hidden></p></div>
+  <div class="cup"><svg viewBox="0 0 400 400" aria-hidden="true">
+<g class="steam" fill="none" stroke="#fbeedb" stroke-width="9" stroke-linecap="round" opacity=".75"><path d="M165 120q-24-28 0-56t0-48"/><path d="M205 120q-24-28 0-56t0-48"/><path d="M245 120q-24-28 0-56t0-48"/></g>
+<ellipse cx="200" cy="340" rx="170" ry="34" fill="#e9d3b0"/><ellipse cx="200" cy="334" rx="115" ry="20" fill="#d9bd92"/>
+<path d="M300 185h24a48 48 0 0 1 0 96h-36" fill="none" stroke="#fffaf2" stroke-width="24"/>
+<path d="M95 160h210v70q0 105-105 105T95 230Z" fill="#fffaf2"/>
+<ellipse cx="200" cy="160" rx="105" ry="25" fill="#fffaf2"/><ellipse cx="200" cy="161" rx="90" ry="18" fill="#5a2f1a"/>
+<path d="M200 173q-40-12-18-20q12-3 18 7q6-10 18-7q22 8-18 20Z" fill="#d9a066"/></svg></div>
+</div>
+<section id="carte"><p class="eyebrow">À déguster</p><h2>Notre carte</h2>
+  <div class="chips"><button data-filter="tout" aria-pressed="true">Tout</button><button data-filter="cafe" aria-pressed="false">Boissons chaudes</button><button data-filter="matin" aria-pressed="false">Petit-déjeuner</button><button data-filter="douceur" aria-pressed="false">Douceurs</button></div>
+  <ul class="menu"><li data-cat="cafe"><div><h3>Express</h3><p>Court et intense</p></div><b>3 DT</b></li><li data-cat="cafe"><div><h3>Capucin</h3><p>Express et une touche de lait</p></div><b>3.5 DT</b></li><li data-cat="cafe"><div><h3>Cappuccino</h3><p>Mousse onctueuse, cacao</p></div><b>5 DT</b></li><li data-cat="cafe"><div><h3>Thé à la menthe</h3><p>Aux pignons sur demande</p></div><b>4 DT</b></li><li data-cat="matin"><div><h3>Matin simple</h3><p>Croissant, café, jus d’orange</p></div><b>9 DT</b></li><li data-cat="matin"><div><h3>Matin tunisien</h3><p>Ojja, pain tabouna, thé</p></div><b>14 DT</b></li><li data-cat="matin"><div><h3>Tartines</h3><p>Beurre, confiture de figues</p></div><b>7 DT</b></li><li data-cat="douceur"><div><h3>Cheesecake</h3><p>Coulis de fruits rouges</p></div><b>8 DT</b></li><li data-cat="douceur"><div><h3>Makroudh</h3><p>Aux dattes, fait maison</p></div><b>5 DT</b></li><li data-cat="douceur"><div><h3>Crêpe</h3><p>Chocolat ou miel</p></div><b>7 DT</b></li></ul></section>
+<section id="esprit"><div class="quote"><p class="eyebrow">Notre esprit</p><h2>Une pause qui fait du bien.</h2><p>Un café de quartier imaginé pour les rencontres, les révisions entre amis et les petits moments rien qu’à soi.</p></div></section>
+<section id="visite"><p class="eyebrow">Rendez-nous visite</p><h2>On vous garde une place.</h2>
+  <div class="infos"><div><h3>Adresse</h3><p>Centre-ville, Tunis</p></div><div><h3>Horaires</h3><p>Tous les jours<br>07:00 – 20:00</p></div><div><h3>Contact</h3><p>+216 00 000 000<br><a href="mailto:contact@example.com">contact@example.com</a></p></div></div></section>
 </main>
-<footer>© 2026 Café Matin — Projet fictif de démonstration.</footer>
+<footer><div class="wrap"><span>© 2026 Café Matin · Projet fictif de démonstration</span><a href="../index.html#projets">← Retour au portfolio</a></div></footer>
 <script src="script.js"></script>
-</body></html>
+</body>
+</html>
